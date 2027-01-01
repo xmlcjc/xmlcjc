@@ -3,7 +3,7 @@
 <img src="./dawn.svg" width="100%" alt="Mapping the world, building what I love.">
 </picture>
 
-<h2><img src="./hello.gif" width="100%" alt="你好，我是 xmlcjc。"></h2>
+<h2><img src="./greeting.svg" width="100%" alt="你好，我是 xmlcjc。"></h2>
 
 <p>我喜欢用地图讲故事，也喜欢给自己写工具。从处理遥感影像到整理日常阅读，我的项目大多从一个具体的问题开始。</p>
 

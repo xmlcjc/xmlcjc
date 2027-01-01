@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title">
+<title id="title">你好，我是 xmlcjc。</title>
+<style>
+text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-size:104px;font-weight:700;text-anchor:middle;fill:#108e86;text-rendering:geometricPrecision}
+.name{fill:#ea6822;font-family:"Microsoft YaHei","Segoe UI",Arial,sans-serif}
+@media(prefers-color-scheme:dark){text{fill:#37b7ac}.name{fill:#ff863f}}
+</style>
+<g transform="translate(75 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.000s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.000s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;4;-1.4;0;0"/>
+<text class="cn">你</text></g></g></g>
+<g transform="translate(184 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.127s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.127s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;-4;1.4;0;0"/>
+<text class="cn">好</text></g></g></g>
+<g transform="translate(294 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.254s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.254s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;4;-1.4;0;0"/>
+<text class="cn">，</text></g></g></g>
+<g transform="translate(374 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.381s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.381s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;-4;1.4;0;0"/>
+<text class="cn">我</text></g></g></g>
+<g transform="translate(485 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.508s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.508s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;4;-1.4;0;0"/>
+<text class="cn">是</text></g></g></g>
+<g transform="translate(590 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.635s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.635s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;-4;1.4;0;0"/>
+<text class="name">x</text></g></g></g>
+<g transform="translate(678 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.762s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.762s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;4;-1.4;0;0"/>
+<text class="name">m</text></g></g></g>
+<g transform="translate(753 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="0.889s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="0.889s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;-4;1.4;0;0"/>
+<text class="name">l</text></g></g></g>
+<g transform="translate(799 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="1.016s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="1.016s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;4;-1.4;0;0"/>
+<text class="name">c</text></g></g></g>
+<g transform="translate(851 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="1.143s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="1.143s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;-4;1.4;0;0"/>
+<text class="name">j</text></g></g></g>
+<g transform="translate(905 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="1.270s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="1.270s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;4;-1.4;0;0"/>
+<text class="name">c</text></g></g></g>
+<g transform="translate(986 165)"><g>
+<animateTransform attributeName="transform" type="translate" begin="1.397s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.024;.067;.112;.139;.168;1" values="0 0;0 5;0 -43;0 5;0 -5;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.24 .8 .38 1;.6 0 .84 .34;.3 .7 .5 1;.45 0 .65 1;0 0 1 1"/>
+<g><animateTransform attributeName="transform" type="rotate" begin="1.397s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.067;.112;.168;1" values="0;-4;1.4;0;0"/>
+<text class="name">。</text></g></g></g>
+<g transform="translate(1041 114) scale(0.975)"><g>
+<animateTransform attributeName="transform" type="scale" begin="1.48s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.05;.11;.18;.34;.62;.86;1" values="1;1.28;.91;1;1;.78;1.08;1"/>
+<path fill="#ffae30" d="M0 -50 Q5 -7 40 0 Q5 7 0 50 Q-5 7 -40 0 Q-5 -7 0 -50Z"/></g></g>
+<g transform="translate(1105 64) scale(0.525)"><g>
+<animateTransform attributeName="transform" type="scale" begin="1.62s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.05;.11;.18;.34;.62;.86;1" values="1;1.28;.91;1;1;.78;1.08;1"/>
+<path fill="#ffae30" d="M0 -50 Q5 -7 40 0 Q5 7 0 50 Q-5 7 -40 0 Q-5 -7 0 -50Z"/></g></g>
+<g transform="translate(1122 145) scale(0.35)"><g>
+<animateTransform attributeName="transform" type="scale" begin="1.76s" dur="4.6s" repeatCount="indefinite" keyTimes="0;.05;.11;.18;.34;.62;.86;1" values="1;1.28;.91;1;1;.78;1.08;1"/>
+<path fill="#ffae30" d="M0 -50 Q5 -7 40 0 Q5 7 0 50 Q-5 7 -40 0 Q-5 -7 0 -50Z"/></g></g></svg>
