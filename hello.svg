@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="84" viewBox="0 0 550 84">
+<title>你好，我是 xmlcjc。</title>
+<style>
+text{font:700 49px 'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif;fill:#177673}
+.name{fill:#d45a22}
+@media(prefers-color-scheme:dark){text{fill:#66daca}.name{fill:#ffb564}}
+@media(prefers-reduced-motion:no-preference){
+.pop{animation:pop 6.4s infinite both}
+@keyframes pop{0%,1%{opacity:0;transform:translateY(17px) scale(.55)}5%{opacity:1;transform:translateY(-9px) scale(1.09) rotate(-5deg)}8%{transform:translateY(3px) scale(.97)}11%{transform:translateY(-2px)}14%,77%{opacity:1;transform:none}84%,100%{opacity:0;transform:translateY(6px)}}
+}
+</style><g transform="translate(2 59)"><g class="pop" style="animation-delay:0.000s"><text class="hi">你</text></g></g>
+<g transform="translate(55 59)"><g class="pop" style="animation-delay:0.105s"><text class="hi">好</text></g></g>
+<g transform="translate(108 59)"><g class="pop" style="animation-delay:0.210s"><text class="hi">，</text></g></g>
+<g transform="translate(155 59)"><g class="pop" style="animation-delay:0.315s"><text class="hi">我</text></g></g>
+<g transform="translate(208 59)"><g class="pop" style="animation-delay:0.420s"><text class="hi">是</text></g></g>
+<g transform="translate(276 59)"><g class="pop" style="animation-delay:0.525s"><text class="name">x</text></g></g>
+<g transform="translate(304 59)"><g class="pop" style="animation-delay:0.630s"><text class="name">m</text></g></g>
+<g transform="translate(349 59)"><g class="pop" style="animation-delay:0.735s"><text class="name">l</text></g></g>
+<g transform="translate(364 59)"><g class="pop" style="animation-delay:0.840s"><text class="name">c</text></g></g>
+<g transform="translate(389 59)"><g class="pop" style="animation-delay:0.945s"><text class="name">j</text></g></g>
+<g transform="translate(405 59)"><g class="pop" style="animation-delay:1.050s"><text class="name">c</text></g></g>
+<g transform="translate(438 59)"><g class="pop" style="animation-delay:1.155s"><text class="name">。</text></g></g>
+<g transform="translate(496 37)" class="spark"><path class="pop" style="animation-delay:1.26s" fill="#ffad36" d="M0 -22Q3 -3 17 0Q3 3 0 22Q-3 3 -17 0Q-3 -3 0 -22 M24 -24l3 7 6 3-6 3-3 7-3-7-6-3 6-3Z"/></g></svg>

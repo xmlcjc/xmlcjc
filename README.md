@@ -3,7 +3,20 @@
   <img src="./dawn.svg" width="100%" alt="xmlcjc · 地理信息、遥感与编程">
 </picture>
 
-<p>你好，我是 <strong>xmlcjc</strong>。我喜欢用地图讲故事，也给自己写工具，解决从处理卫星影像到日常阅读的小麻烦。</p>
+<img src="./hello.svg" width="310" alt="你好，我是 xmlcjc。">
+
+<p>我喜欢用地图讲故事，也给自己写工具，解决从处理卫星影像到日常阅读的小麻烦。</p>
+
+<a href="https://github.com/xmlcjc/xmlcjc/actions/workflows/mountains.yml"><img src="./ridge.svg" width="100%" alt="最近 12 个月的提交次数与新增行数，山峰越高代表提交越多"></a>
+
+<details>
+<summary>山峰怎么算？</summary>
+
+山峰高度代表每月提交次数，绿色数字是新增行数。按北京时间统计我在自己公开的非 Fork 仓库默认分支上的提交，包含当月。相同提交只计一次，合并提交不重复累计行数。新增行数也包括文档和数据文件。
+
+[查看更新记录](https://github.com/xmlcjc/xmlcjc/actions/workflows/mountains.yml) · [绘图脚本](./mountains.py)
+
+</details>
 
 <h2>我的作品</h2>
 
