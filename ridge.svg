@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="358" viewBox="0 0 1200 358">
+<title>2026-02 — 2027-01 · 55 次提交 · 新增 90,115 行</title>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#10273e"/><stop offset="1" stop-color="#235466"/></linearGradient>
+<linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#ffce87"/><stop offset=".36" stop-color="#53c2ac"/><stop offset="1" stop-color="#216879"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI','Microsoft YaHei',sans-serif;fill:#ebfffa;font-size:19px;font-variant-numeric:tabular-nums}
+.num{font-weight:700;fill:#ffd497;font-size:21px}
+@media(prefers-reduced-motion:no-preference){
+.trail{animation:trace 2.1s ease-out both}@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.beacon{animation:pulse 2.5s infinite}@keyframes pulse{from{r:5;opacity:.9}to{r:17;opacity:0}}
+}
+</style>
+<rect width="1200" height="358" rx="22" fill="url(#bg)"/>
+<text x="35" y="47" style="font-size:26px;font-weight:700">每月提交</text>
+<text x="175" y="46" style="fill:#b3d5dd">2026.02 — 2027.01</text>
+<text x="1164" y="47" text-anchor="end" style="font-size:23px">55 次提交　<tspan fill="#84e4cf">+90,115 行</tspan></text>
+<path d="M35 70H1165 M35 228H1165" stroke="#b3e6ed" opacity=".28"/>
+<text x="31" y="269">月份</text><text x="31" y="301" class="num">提交</text><text x="31" y="334" style="fill:#84e4cf">新增行</text>
+<path d="M149 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M240 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M331 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M422 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M513 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M604 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M695 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M786 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M877 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M968 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M1059 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M1150 84V228" stroke="#d7fff5" opacity=".15" stroke-dasharray="3 6"/>
+<path d="M149,228 240,228 331,228 422,228 513,228 604,228 695,228 786,228 877,102 968,183 1059,216 1150,187 V228 H149Z" fill="url(#ridge)"/><path d="M149,228 240,228 331,228 422,228 513,228 604,228 695,228 786,228 877,102 968,183 1059,216 1150,187" fill="none" stroke="#87e1ce" stroke-width="3" opacity=".5"/><path class="trail" d="M149,228 240,228 331,228 422,228 513,228 604,228 695,228 786,228 877,102 968,183 1059,216 1150,187" pathLength="1" stroke-dasharray="1" fill="none" stroke="#ffdc9e" stroke-width="3"/>
+<g text-anchor="middle">
+<circle cx="149" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="149" y="269">2月</text>
+<text x="149" y="301" class="num">0</text>
+<text x="149" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="240" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="240" y="269">3月</text>
+<text x="240" y="301" class="num">0</text>
+<text x="240" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="331" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="331" y="269">4月</text>
+<text x="331" y="301" class="num">0</text>
+<text x="331" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="422" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="422" y="269">5月</text>
+<text x="422" y="301" class="num">0</text>
+<text x="422" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="513" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="513" y="269">6月</text>
+<text x="513" y="301" class="num">0</text>
+<text x="513" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="604" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="604" y="269">7月</text>
+<text x="604" y="301" class="num">0</text>
+<text x="604" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="695" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="695" y="269">8月</text>
+<text x="695" y="301" class="num">0</text>
+<text x="695" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="786" cy="228" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="786" y="269">9月</text>
+<text x="786" y="301" class="num">0</text>
+<text x="786" y="334" style="font-size:18px;fill:#84e4cf">0</text></g>
+<g text-anchor="middle">
+<circle cx="877" cy="102" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="877" y="269">10月</text>
+<text x="877" y="301" class="num">31</text>
+<text x="877" y="334" style="font-size:18px;fill:#84e4cf">20,201</text></g>
+<g text-anchor="middle">
+<circle cx="968" cy="183" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="968" y="269">11月</text>
+<text x="968" y="301" class="num">11</text>
+<text x="968" y="334" style="font-size:18px;fill:#84e4cf">20,433</text></g>
+<g text-anchor="middle">
+<circle cx="1059" cy="216" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="1059" y="269">12月</text>
+<text x="1059" y="301" class="num">3</text>
+<text x="1059" y="334" style="font-size:18px;fill:#84e4cf">5,022</text></g>
+<circle class="beacon" cx="1150" cy="187" r="10" fill="none" stroke="#ffe2ac" stroke-width="2"/>
+<g text-anchor="middle">
+<circle cx="1150" cy="187" r="5" fill="#ffce87" stroke="#19394a" stroke-width="2"/>
+<text x="1150" y="269">1月</text>
+<text x="1150" y="301" class="num">10</text>
+<text x="1150" y="334" style="font-size:18px;fill:#84e4cf">44,459</text></g>
+</svg>
