@@ -1,9 +1,9 @@
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-<img src="./light.svg" width="100%" alt="Mapping the world, building what I love.">
+<source media="(prefers-color-scheme: dark)" srcset="./dusk.svg">
+<img src="./dawn.svg" width="100%" alt="xmlcjc · GIS / Remote Sensing / Code">
 </picture>
 
-<h2>你好，我是 xmlcjc。</h2>
+<h2><img src="./hello.gif" width="299" alt="你好，我是 xmlcjc。"></h2>
 
 <p>我喜欢用地图讲故事，也喜欢给自己写工具。从处理遥感影像到整理日常阅读，我的项目大多从一个具体的问题开始。</p>
 
@@ -26,3 +26,5 @@
 <img src="./landsat.png" width="100%" alt="landsat-mtl-fixer">
 
 </details>
+
+<img src="./peaks.svg" width="100%" alt="最近四个月的提交次数与新增行数，主峰高度反映提交次数">
